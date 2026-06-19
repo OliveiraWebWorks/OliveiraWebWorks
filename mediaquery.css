@@ -1,5 +1,17 @@
 @media screen and (max-width: 768px){
     .containerSobre{
-        height: 400px;
+        height: 500px;
     }
+}
+
+@media screen and (max-width: 767px){
+    .containerSobre{
+        height: 500px;
+    }
+
+    @media screen and (max-width: 480px){
+    .containerSobre{
+        height: 500px;
+    }
+}
 }
